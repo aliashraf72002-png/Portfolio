@@ -1,0 +1,7 @@
+{
+  "name": "Elite Portfolio CMS",
+  "description": "A high-end professional portfolio with a comprehensive admin dashboard for project management, profile customization, and AI-powered content generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
